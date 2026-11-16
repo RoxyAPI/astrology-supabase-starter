@@ -14,8 +14,9 @@ Reads `daily_reading` first. On a hit it returns the stored payload and never ca
 calls `GET /astrology/horoscope/{sign}/daily`, writes the row, and returns it. One call per sign per day,
 whatever the traffic.
 
-The reading carries `overview`, `love`, `career`, `health`, `finance`, `advice`, `luckyNumber`, `luckyColor`,
-`compatibleSigns`, `moonSign`, `moonPhase` and `energyRating`.
+The reading carries `overview`, `love`, `career`, `health`, `finance`, `advice`, `column`, `focus`, `events`,
+`positions`, `crystal`, `luckyNumber`, `luckyColor`, `compatibleSigns`, `activeTransits`, `moonSign`,
+`moonPhase` and `energyRating`.
 
 ## `natal-chart`
 
