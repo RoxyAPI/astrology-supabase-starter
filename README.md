@@ -5,6 +5,7 @@ Serve astrology readings from your own Supabase project. Two Edge Functions call
 level security, and the API key never leaves a project secret. One API key covers 18+ insight domains, every
 calculation verified against NASA JPL Horizons. MIT, so rebrand it and ship it.
 
+[![Build with AI](https://img.shields.io/badge/Build_with_AI-Open_in_your_builder-0b7285?style=for-the-badge)](https://roxyapi.com/templates/astrology-supabase-starter#builders)
 [![Get API Key](https://img.shields.io/badge/Get_API_Key-roxyapi.com-0b7285?style=for-the-badge)](https://roxyapi.com/pricing)
 [![Try API Live](https://img.shields.io/badge/Try_API_Live-api--reference-1864ab?style=for-the-badge)](https://roxyapi.com/api-reference)
 [![Remote MCP](https://img.shields.io/badge/Remote_MCP-for_agents-5f3dc4?style=for-the-badge)](https://roxyapi.com/docs/mcp)
