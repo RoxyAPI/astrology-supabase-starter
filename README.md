@@ -13,6 +13,10 @@ calculation verified against NASA JPL Horizons. MIT, so rebrand it and ship it.
 [![Supabase guide](https://img.shields.io/badge/Supabase_guide-three_paths-0b7285?style=for-the-badge)](https://roxyapi.com/docs/integrations/supabase)
 [![More templates](https://img.shields.io/badge/More_templates-open_source-495057?style=for-the-badge)](https://roxyapi.com/templates)
 
+MIT licensed. Runs on a RoxyAPI key: a free 14-day trial key on request at
+[roxyapi.com/contact](https://roxyapi.com/contact?subject=trial), or any plan from $39 a month for every
+domain.
+
 ## What you get
 
 | Piece             | What it does                                                                                                                         |
@@ -31,7 +35,8 @@ supabase link --project-ref your-project-ref
 supabase db push && supabase functions deploy
 ```
 
-Get a key at [roxyapi.com/pricing](https://roxyapi.com/pricing). To run it locally instead, put
+Get a key at [roxyapi.com/pricing](https://roxyapi.com/pricing), or ask for a free 14-day trial key at
+[roxyapi.com/contact](https://roxyapi.com/contact?subject=trial). To run it locally instead, put
 `ROXY_API_KEY=your_key_here` in `supabase/functions/.env`, run `supabase start` then
 `supabase functions serve`, and open `demo/index.html` with the publishable key that `supabase start` prints.
 
@@ -83,8 +88,8 @@ routes to the rest.
 
 ## Built with RoxyAPI
 
-One key, 18+ insight domains, typed SDKs in five languages, Remote MCP for agents, and flat pricing with every
-domain included. [Pricing](https://roxyapi.com/pricing) . [Docs](https://roxyapi.com/docs) .
+One key, 18+ insight domains, typed SDKs in seven languages, Remote MCP for agents, and flat pricing with
+every domain included. [Pricing](https://roxyapi.com/pricing) . [Docs](https://roxyapi.com/docs) .
 [Remote MCP](https://roxyapi.com/docs/mcp) . [Methodology](https://roxyapi.com/methodology) .
 [Templates](https://roxyapi.com/templates)
 
